@@ -42,52 +42,6 @@ This project aims to improve public safety by automatically identifying dangerou
 
 ---
 
-## System Requirements
-
-### Hardware Requirements
-- Intel i3 Processor or above
-- Minimum 4GB RAM
-- 250GB Storage
-
-### Software Requirements
-- Python 3.7+
-- OpenCV
-- TensorFlow / Keras
-- Anaconda / Jupyter Notebook / Google Colab
-
----
-
-## Project Modules
-
-### 1. Data Ingestion Module
-- Captures live webcam streams
-- Reads image and video inputs
-
-### 2. Pre-processing Module
-- Frame extraction
-- Image resizing and normalization
-
-### 3. Deep Learning Detection Module
-- Loads trained SSD/Faster R-CNN models
-- Detects weapons with bounding boxes
-
-### 4. Alert and Notification Module
-- Triggers beep/alarm on weapon detection
-- Generates visual alerts
-
-### 5. Output Visualization Module
-- Displays detection results
-- Shows confidence scores and labels
-
-### 6. Training and Evaluation Module
-- Dataset loading and augmentation
-- Accuracy and loss graph generation
-
-### 7. User Interface Module
-- GUI developed using Tkinter
-- Easy image/video upload and detection
-
----
 
 ## Working Process
 1. Upload dataset or input image/video
@@ -108,20 +62,17 @@ This project aims to improve public safety by automatically identifying dangerou
 
 ---
 
-## Future Enhancements
-- Integration with smart CCTV systems
-- Detection of more dangerous objects
-- Edge device deployment
-- Cloud-based alert system
-- Advanced transformer-based models
-
----
 
 ## Output
 - Weapon detection from images
 - Weapon detection from videos
 - Real-time webcam detection
 - Accuracy and loss graphs
+
+---
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/a3309115-139b-4ca5-9e86-c9d503e98bcc" />
+
+
 
 ---
 
