@@ -70,7 +70,7 @@ This project aims to improve public safety by automatically identifying dangerou
 - Accuracy and loss graphs
 
 ---
-<img width="500" height="529" alt="image" src="https://github.com/user-attachments/assets/a3309115-139b-4ca5-9e86-c9d503e98bcc" />
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/a3309115-139b-4ca5-9e86-c9d503e98bcc" />
 
 
 
